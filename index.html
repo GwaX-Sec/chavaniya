@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Message For You 💌</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="container">
+        <!-- Floating Hearts Background -->
+        <div id="hearts-bg"></div>
+
+        <!-- Main Card -->
+        <main class="glass-card" id="main-content">
+            <div id="question-container">
+                <!-- Content will be injected here by script.js -->
+                <div class="fade-in">
+                    <h1 id="question-text">Hi… I want to ask you something 💌</h1>
+                    <div class="button-group-row">
+                        <button id="yes-choice" class="choice-btn yes-choice">YES ❤️</button>
+                        <button id="no-choice" class="choice-btn no-choice">NO 😢</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Proposal Final Screen (Hidden) -->
+            <div id="proposal-container" class="hidden">
+                <h1 class="proposal-text">Will you be my partner? ❤️</h1>
+                <div class="button-group proposal-buttons">
+                    <button id="yes-btn" class="glow-btn">YES ❤️</button>
+                    <button id="no-btn" class="glass-btn">NO 😢</button>
+                </div>
+            </div>
+
+            <!-- Success Screen (Hidden) -->
+            <div id="success-container" class="hidden">
+                <div class="heart-explosion">❤️</div>
+                <h1 class="success-text">You just made someone the happiest person alive ❤️</h1>
+                <p class="success-subtext">Forever and always. ✨</p>
+            </div>
+        </main>
+
+        <!-- No Button Funny Messages -->
+        <div id="message-portal"></div>
+
+        <footer class="footer">
+            <p>Made with ❤️ by Chavaniya just for you</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
